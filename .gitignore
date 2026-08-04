@@ -1,0 +1,25 @@
+# Jupyter
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+*-checkpoint.py
+
+# Anaconda Navigator project metadata
+anaconda_projects/
+
+# Video files (too large for a normal git push; host externally if needed)
+*.mp4
+*.mov
+*.avi
+
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environments
+.venv/
+venv/
+env/
