@@ -4,5 +4,7 @@ matplotlib
 seaborn
 scikit-learn
 xgboost
+joblib
 dash
 plotly
+jupyter
