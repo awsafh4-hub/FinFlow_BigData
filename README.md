@@ -2,9 +2,7 @@
 
 A Big Data Analytics project that simulates and analyses transaction-level financial data for
 Malaysian small and medium enterprises (SMEs), then builds a machine learning pipeline that
-scores SME creditworthiness as an alternative to traditional bank credit checks. Built as an
-assignment for the Big Data Analytics course (IB4208E).
-
+scores SME creditworthiness as an alternative to traditional bank credit checks. 
 ## Problem
 
 Malaysian SMEs are frequently rejected for financing by traditional banks due to insufficient
