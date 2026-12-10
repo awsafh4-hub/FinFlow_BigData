@@ -1,4 +1,4 @@
-Transaction_ID,Timestamp,SME_ID,Business_Type,State,Business_Age_Years,Monthly_Transaction_Volume,Monthly_Revenue_MYR,Avg_Transaction_Value_MYR,Payment_Channel,Cash_Flow_Consistency_Score,Seasonal_Spike_Flag,Late_Payment_Count,Repeat_Customer_Rate_Pct,Loan_Applied_MYR,FinFlow_Credit_Score,Loan_Approved,Repayment_Status
+Transaction_ID,Timestamp,SME_ID,Business_Type,State,Business_Age_Years,Monthly_Transaction_Volume,Monthly_Revenue_MYR,Avg_Transaction_Value_MYR,Payment_Channel,Cash_Flow_Consistency_Score,Seasonal_Spike_Flag,Late_Payment_Count,Repeat_Customer_Rate_Pct,Financing_Applied_MYR,FinFlow_Credit_Score,Financing_Approved,Repayment_Status
 TXN-004126,2020-01-01,SME-0274,F&B,Selangor,6,116,15493.27,133.56,e-Wallet,0.8,False,4,69.0,43000.0,580,True,Defaulted
 TXN-001248,2020-01-01,SME-0214,Services,Kuala Lumpur,2,61,29265.8,479.77,Bank Transfer,0.434,False,6,47.4,34000.0,345,False,On-Time
 TXN-003875,2020-01-01,SME-0075,F&B,Selangor,14,164,18443.88,112.46,Bank Transfer,0.811,False,2,57.0,37000.0,723,True,Late

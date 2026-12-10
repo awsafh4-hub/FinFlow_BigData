@@ -1,4 +1,4 @@
-# FinFlow — AI-Powered Alternative Credit Scoring for Malaysian SMEs
+# FinFlow — AI-Powered Alternative Financing Eligibility Scoring for Malaysian SMEs
 
 A Big Data Analytics project that simulates and analyses transaction-level financial data for
 Malaysian small and medium enterprises (SMEs), then builds a machine learning pipeline that
@@ -11,7 +11,7 @@ Malaysian SMEs are frequently rejected for financing by traditional banks due to
 documentation, thin credit history, or lack of collateral — even when their underlying cash flow
 is healthy. This project explores whether transaction-level behavioural data (revenue trends,
 payment consistency, repeat customer rate, seasonal patterns) can be used to build a fairer,
-data-driven alternative credit score.
+data-driven alternative financing eligibility score.
 
 ## What's in this repo
 
@@ -20,8 +20,8 @@ data-driven alternative credit score.
 | `FinFlow_Section1_Dataset.ipynb` | Synthetic Big Data generation — 6,000 transaction records over 2020–2024, demonstrating Volume, Velocity, Variety, Veracity and Value (the Big Data 5Vs), with seven validation rules evaluated on the generated data |
 | `FinFlow_Section2_Visualisations.ipynb` | Exploratory analysis and KPI charts (revenue time series with the MCO contraction and Raya spikes, credit score by sector, consistency-versus-score scatter) |
 | `FinFlow_Section3_MachineLearning.ipynb` | Feature engineering and three regression models (Linear Regression, Random Forest, XGBoost) to predict monthly revenue, plus feature importance, a 2025 forecast, residual analysis, and model persistence to `models/` |
-| `FinFlow_Section_MarketResearch.ipynb` | Six market-sizing charts on the Malaysian SME financing landscape (market size, rejection reasons, sector mix and customer profile, seasonal loan demand, competitor growth, geographic opportunity). These are hand-entered desk-research figures, not computed from the dataset — see the provenance note below |
-| `finflow_dashboard.ipynb` | An interactive Dash/Plotly dashboard: six KPI cards and seven linked charts, all driven by year-range, sector, state and loan-outcome filters |
+| `FinFlow_Section_MarketResearch.ipynb` | Six market-sizing charts on the Malaysian SME financing landscape (market size, rejection reasons, sector mix and customer profile, seasonal financing demand, competitor growth, geographic opportunity). These are hand-entered desk-research figures, not computed from the dataset — see the provenance note below |
+| `finflow_dashboard.ipynb` | An interactive Dash/Plotly dashboard: six KPI cards and seven linked charts, all driven by year-range, sector, state and financing-outcome filters |
 
 ```
 FinFlow_BigData/
@@ -42,7 +42,7 @@ FinFlow_BigData/
 
 `finflow_dataset.csv` — 6,000 synthetic SME transaction records (2020–2024), 18 columns
 including business type, state, monthly revenue, cash flow consistency score, late payment
-count, repeat customer rate, loan amount applied, FinFlow credit score, loan approval outcome,
+count, repeat customer rate, financing amount applied, FinFlow credit score, financing approval outcome,
 and repayment status. Regenerate it with `FinFlow_Section1_Dataset.ipynb` (`np.random.seed(42)`).
 
 Known limitation: each row is generated independently and an `SME_ID` is then sampled onto
